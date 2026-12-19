@@ -1,0 +1,6 @@
+{
+  "name": "MiniFL",
+  "description": "Browser-based digital audio workstation inspired by FL Studio's workflow with step sequencer, piano roll, playlist arrangement, mixer with effects, Web MIDI, IndexedDB persistence, and WAV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

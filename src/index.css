@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-daw-bg: #1b1b1f;
+  --color-daw-panel: #202026;
+  --color-daw-surface: #25252d;
+  --color-daw-raised: #2d2d36;
+  --color-daw-border: #2a2a32;
+  --color-daw-accent: #e0913a;
+  --color-daw-accent-hover: #ec9f4b;
+  --color-daw-play: #9ece6a;
+  --color-daw-danger: #f7768e;
+  --color-daw-info: #7aa2f7;
+  --color-daw-muted: #8b8d9c;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    background-color: #1b1b1f;
+    color: #e6e6ec;
+    font-family: var(--font-sans);
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #3a3a46 #1b1b1f;
+  }
+
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #1b1b1f;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: #3a3a46;
+    border-radius: 4px;
+    border: 2px solid #1b1b1f;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background: #4e4e5e;
+  }
+
+  input[type="range"] {
+    accent-color: #e0913a;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
